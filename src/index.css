@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Be Vietnam Pro", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-accent: "Playfair Display", Georgia, serif;
+
+  --color-primary: #705765;
+  --color-primary-container: #f8d7e8;
+  --color-on-primary-container: #755c6a;
+  --color-background: #fff8f9;
+  --color-on-background: #1d1b1c;
+  --color-on-surface: #1d1b1c;
+  --color-on-surface-variant: #4d4449;
+  --color-surface-container: #f3eced;
+  --color-surface-container-low: #f9f2f3;
+  --color-surface-container-high: #ede6e7;
+  --color-secondary: #5c5d6e;
+}
+
+@keyframes heartbeat {
+  0% { transform: scale(1); }
+  14% { transform: scale(1.1); }
+  28% { transform: scale(1); }
+  42% { transform: scale(1.1); }
+  70% { transform: scale(1); }
+}
+
+.animate-heartbeat {
+  animation: heartbeat 1.5s ease-in-out infinite;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.text-glow {
+  text-shadow: 0 0 20px rgba(248, 215, 232, 0.8);
+}
+
+.floating {
+  animation: floating 6s ease-in-out infinite;
+}
+
+@keyframes floating {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.note-card {
+  background-color: #F5F5DC;
+  background-image: radial-gradient(#d1d1b8 0.5px, transparent 0.5px);
+  background-size: 16px 16px;
+  box-shadow: 0 10px 25px rgba(248, 215, 232, 0.3);
+}
+

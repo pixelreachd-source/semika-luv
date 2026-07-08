@@ -1,0 +1,6 @@
+{
+  "name": "Semika & Pratik Sanctuary",
+  "description": "An intimate, romantic, and ethereal digital sanctuary and shared memories gallery for Semika and Pratik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
